@@ -1,0 +1,14 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/ad2120/Hit-the-Number.git
+    commit_sha: ea36e2a2de0b4ea91ccafd6e36c1796705b1e0f4
+short_description: "A brainy app to guess a 4 digit #"
+description: "Guess a 4-digit # the Flipper Zero created in 9 tries while receiving feedback on your guesses"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/01.png
+  - screenshots/02.png
+  - screenshots/03.png
+  - screenshots/04.png
+  - screenshots/05.png
