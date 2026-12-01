@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/gbhobbytech/flipper-ac-multi-remote.git
-    commit_sha: 3e0e74a72d53bbbd54e53cf60cb2aa61ff35882c
+    commit_sha: 2edaa78782726b4b2a1be7dd0126beee8e641fae
 
 short_description: Multi-profile infrared controller for air conditioners
 
