@@ -2,8 +2,8 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/anubisdarkwatch/GhostWatch.git
-    commit_sha: 12997db00596cfe59f2eff2e99f548ed177dcefa
-    subdir: flipper_app/skyshield_companion
+    commit_sha: 87cc94911e090eed4b48ba673e4aa57e8f619785
+    subdir: flipper_app/ghostwatch
 description: "@README.md"
 changelog: "@changelog.md"
 screenshots:
