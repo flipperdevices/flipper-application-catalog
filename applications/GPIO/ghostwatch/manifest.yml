@@ -1,0 +1,12 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/anubisdarkwatch/GhostWatch.git
+    commit_sha: 87cc94911e090eed4b48ba673e4aa57e8f619785
+    subdir: flipper_app/ghostwatch
+description: "@README.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/1.png
+  - screenshots/2.png
+  - screenshots/3.png
