@@ -1,0 +1,11 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/1quirino/flipper-nvtop.git
+    commit_sha: 3039f6c376fb435d815ee89c16a93011fa66c971
+    subdir: app
+short_description: Live USB GPU monitor (nvtop-style)
+description: "@README.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/screen1.png
