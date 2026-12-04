@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Endika/flipper-gurpil.git
-    commit_sha: 41f162670cd52cfec461f08db8cc8aa774f08642
+    commit_sha: b0904214c28be1c73377e2f02f7bedb2be9ad021
 short_description: "Endless side-scroller: pick your wheel shape, the terrain decides your speed."
 description: |
   Gurpil is an endless side-scroller for the Flipper Zero. The ground scrolls by in zones —
@@ -16,8 +16,9 @@ description: |
   is endless and only ends when the clock runs out. Your best distance is saved to the SD card.
   Fully offline — no network, no accounts.
 author: Endika
-version: 0.1.10
+version: 0.1.11
 changelog: |
+  - v0.1.11: Rebuilt for firmware 1.5.1 (API 88.2).
   - v0.1.10: A best distance that cannot be read is kept instead of being overwritten.
   - v0.1.8: Incremental speed ramp — runs open gentle at x1 and build to x2 and x3 (full speed)
     as you go, with the current tier shown beside the speed bar.
