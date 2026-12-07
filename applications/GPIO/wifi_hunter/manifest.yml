@@ -1,0 +1,16 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/mhs30/flipperzero-wifi-hunter.git
+    commit_sha: 66553d5082aff5a7ecb0661050d73fbec30f2c0f
+short_description: "Find a WiFi network, device, camera or rogue hotspot by walking toward its signal. Get warned about deauth, evil twins, Pineapples and more. Needs the WiFi Dev Board running Marauder."
+description: "@README.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/menu.png
+  - screenshots/scanning.png
+  - screenshots/list.png
+  - screenshots/devices.png
+  - screenshots/tracking.png
+  - screenshots/watch.png
+  - screenshots/watching.png
