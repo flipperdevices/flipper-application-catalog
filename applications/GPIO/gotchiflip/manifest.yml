@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/kyotoplaya/gotchiflip.git
-    commit_sha: "b9c46eb367408f911084879c047ee40c7c4a0a2c"
+    commit_sha: "ebb557412ba19cbb6b4cecb6aacaa99ba1ead82b"
     subdir: flipper_app
 id: gotchiflip
 category: GPIO
