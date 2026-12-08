@@ -1,0 +1,14 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/patr1k/loratalk.git
+    commit_sha: 22d2288e0c1adf9bc79e8d6326232f746fe5e1f2
+description: "@docs/catalog_description.md"
+changelog: "@docs/changelog.md"
+screenshots:
+  - screenshots/ss0.png
+  - screenshots/ss1.png
+  - screenshots/ss2.png
+  - screenshots/ss3.png
+  - screenshots/ss6.png
+  - screenshots/ss7.png
