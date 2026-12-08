@@ -2,8 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/teiksef/TPMS-Editor-TxF.git
-    commit_sha: f44de7b49dc2f1bd651e52d77664350d03fd0f2f
-    subdir: 
+    commit_sha: aae6b93032195283494934c7c206991e28174458
 description: "@README.md"
 changelog: "@CHANGELOG.md"
 screenshots:
