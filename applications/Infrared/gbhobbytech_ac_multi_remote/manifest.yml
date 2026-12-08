@@ -4,8 +4,6 @@ sourcecode:
     origin: https://github.com/gbhobbytech/flipper-ac-multi-remote.git
     commit_sha: 2edaa78782726b4b2a1be7dd0126beee8e641fae
 
-short_description: Multi-profile infrared controller for air conditioners
-
 description: |
   A/C Master is a multi-profile infrared remote controller for compatible
   air conditioners using Flipper Zero.
