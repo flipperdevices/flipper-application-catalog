@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Prevo128/archanoid-chess.git
-    commit_sha: 3de49ab92dd8eae1e01c824465d16ab74f71e7f1
+    commit_sha: 65c2f5d30256c962932d5ed3379a4644b3cb4f9d
 description: "@./docs/description.md"
 changelog: "@./docs/changelog.md"
 screenshots:
