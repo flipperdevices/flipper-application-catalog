@@ -4,7 +4,6 @@ sourcecode:
     origin: https://github.com/CarlAntaya/phonekb.git
     commit_sha: 7d7f5e825678fd448e58df86bfa2d9d5b7de6ccb
     subdir: flipper_app
-short_description: Use your Android phone as a wireless keyboard and touchpad for a USB-connected PC
 description: "@docs/catalog_description.md"
 changelog: "@changelog.md"
 screenshots:
