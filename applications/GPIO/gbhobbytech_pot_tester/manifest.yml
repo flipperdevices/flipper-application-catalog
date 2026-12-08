@@ -4,8 +4,6 @@ sourcecode:
     origin: https://github.com/gbhobbytech/flipper-pot-tester.git
     commit_sha: 44cc77a12f71049a7f4a1e3d169f1f69f596cbb8
 
-short_description: Test passive potentiometers and analyse their electrical response.
-
 description: |
   Pot Tester is an Enlighten Tech diagnostic tool for testing
   passive potentiometers using three GPIO connections.
