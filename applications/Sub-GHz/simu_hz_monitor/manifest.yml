@@ -3,7 +3,6 @@ sourcecode:
   location:
     origin: https://github.com/aojald/simu-remote-reader.git
     commit_sha: 6c26583486d56a034df78d27afd1f0b2b1fd1b23
-short_description: Listen to a Simu remote and show up, down, my, and the remote id.
 description: "@catalog.md"
 changelog: "@changelog.md"
 screenshots:
