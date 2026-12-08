@@ -4,7 +4,6 @@ sourcecode:
     origin: https://github.com/jdmills-edu/flipper-dstar-hotspot.git
     commit_sha: 4a4e5934f2c4836e4cbed5c6cfb9af26700387ac
     subdir: app
-short_description: D-STAR hotspot and monitor on the Flipper's own radio
 description: |
   Turns the Flipper's CC1101 into a D-STAR modem. It sends and receives D-STAR digital voice
   (GFSK, 4800 bit/s) on 70 cm and speaks the MMDVM serial protocol over USB, so MMDVMHost
