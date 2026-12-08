@@ -3,7 +3,6 @@ sourcecode:
   location:
     origin: https://github.com/ad2120/Hit-the-Number.git
     commit_sha: 8b861fd3863be46705cc54a84036004ab7ed36cd
-short_description: "A brainy app to guess a 4 digit # in under 10 tries."
 description: "@README.md"
 changelog: "@changelog.md"
 screenshots:
