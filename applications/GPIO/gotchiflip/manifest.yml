@@ -2,11 +2,8 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/kyotoplaya/gotchiflip.git
-    commit_sha: "ebb557412ba19cbb6b4cecb6aacaa99ba1ead82b"
+    commit_sha: "3c2fb4c4b5688cbb57f386c430ae5dc4ddda4cf2"
     subdir: flipper_app
-id: gotchiflip
-category: GPIO
-short_description: "ESP32 Wi-Fi handshake and PMKID capture for Flipper Zero"
 description: "@README.md"
 changelog: "@CHANGELOG.md"
 screenshots:
