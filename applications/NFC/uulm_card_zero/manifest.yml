@@ -1,0 +1,12 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/mowi12/uulm-card-zero.git
+    commit_sha: 3e237881b643ff1db0464f5b1bfc8e26d4b6822e
+description: "@.catalog/README.md"
+changelog: "@CHANGELOG.md"
+screenshots:
+  - screenshots/1_result.png
+  - screenshots/2_read.png
+  - screenshots/3_menu.png
+  - screenshots/4_about.png
