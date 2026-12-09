@@ -1,0 +1,14 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Dofeyna/rock-paper-psychic.git
+    commit_sha: 3c7f3d96bedfefbae99cfec2e56c950c0801316a
+description: "@docs/description.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/1_read_you.png
+  - screenshots/2_pick.png
+  - screenshots/3_countdown.png
+  - screenshots/4_match_over.png
+  - screenshots/5_stats.png
+  - screenshots/6_settings.png
