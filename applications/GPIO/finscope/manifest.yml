@@ -1,0 +1,10 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Re11oy/finscope.git
+    commit_sha: 44a0936ee509b14f34e8d7aa3133d8bb2efc679e
+    subdir: flipper
+description: "@.catalog/README.md"
+changelog: "@.catalog/changelog.md"
+screenshots:
+  - screenshots/1.png
