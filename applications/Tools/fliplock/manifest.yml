@@ -1,0 +1,22 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/JuanLassoVelasco/fliplock.git
+    commit_sha: ae1f29622cda764c5cf6976720a9ac4f53b8764f
+
+description: "@./.flipcorg/gallery/README.md"
+short_description: "A virtual password notebook for storing and injecting login credentials"
+changelog: "@./.flipcorg/gallery/CHANGELOG.md"
+author: "JuanLassoVelasco"
+
+screenshots:
+  - ".flipcorg/gallery/flpr-2026-12-09-13-05-34.png"
+  - ".flipcorg/gallery/flpr-2026-12-09-13-06-45.png"
+  - ".flipcorg/gallery/flpr-2026-12-09-13-07-35.png"
+  - ".flipcorg/gallery/flpr-2026-12-09-13-42-30.png"
+  - ".flipcorg/gallery/flpr-2026-12-09-13-43-01.png"
+  - ".flipcorg/gallery/flpr-2026-12-09-13-52-03.png"
+  - ".flipcorg/gallery/flpr-2026-12-09-13-57-57.png"
+
+
+
