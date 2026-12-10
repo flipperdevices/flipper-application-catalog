@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/JuanLassoVelasco/fliplock.git
-    commit_sha: 3018d60d54550ac0e0862a763157fcef887977aa
+    commit_sha: aed61a8091333cec5650c5d94834f040b22d197f
 
 description: "@./.flipcorg/gallery/README.md"
 short_description: "A virtual password notebook for storing and injecting login credentials"
