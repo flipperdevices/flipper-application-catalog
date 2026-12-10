@@ -1,0 +1,19 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/xBuneZ/eki-log.git
+    commit_sha: ed42690ffcaea8b3578f06bdd09ba111773a872f
+short_description: "History, calendar and stats for Suica and other Japanese transit IC cards"
+description: "@README.md"
+changelog: "@./docs/changelog.md"
+screenshots:
+  - "screenshots/01_history.png"
+  - "screenshots/02_history_ja.png"
+  - "screenshots/03_badges.png"
+  - "screenshots/04_calendar.png"
+  - "screenshots/05_stats.png"
+  - "screenshots/06_routes.png"
+  - "screenshots/07_cards.png"
+  - "screenshots/08_menu.png"
+  - "screenshots/10_collection.png"
+  - "screenshots/11_achievements.png"
