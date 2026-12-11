@@ -1,0 +1,16 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/barismert98/ir-school.git
+    commit_sha: 68975bfd6b3452f255c9427d782f4ecbea7c657c
+short_description: Point a remote at your Flipper and learn what it sends
+description: "@README.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/fake.png
+  - screenshots/summary.png
+  - screenshots/bits.png
+  - screenshots/pulses.png
+  - screenshots/why.png
+  - screenshots/compare.png
+  - screenshots/listen.png
