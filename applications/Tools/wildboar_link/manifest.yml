@@ -1,0 +1,15 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/WildBoar-Lab/WildBoar-Link.git
+    commit_sha: 50aeb8470d6f6e6ae2dc5cba2e21cbbab5774739
+short_description: Network diagnostics with ESP32-S3
+description: |
+  Browse Wi-Fi networks and Bluetooth LE advertisements, check local connectivity,
+  and log signal strength to microSD. Requires an external ESP32-S3 running
+  WildBoar Link module firmware.
+changelog: Initial catalog submission.
+screenshots:
+  - flipper/screenshots/wildboar-link-demo-home.png
+  - flipper/screenshots/wildboar-link-demo-wifi.png
+  - flipper/screenshots/wildboar-link-demo-ble.png
