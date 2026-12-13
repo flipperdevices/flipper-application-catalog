@@ -1,0 +1,15 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/mtoolstec/fz-laser-rangefinder.git
+    commit_sha: 0fd4ab7a54ae1747f2367e889e0e42d212dbbfb8
+    subdir: firmware
+description: '@README.md'
+changelog: '@CHANGELOG.md'
+screenshots:
+- screenshots/01.png
+- screenshots/02.png
+- screenshots/03.png
+- screenshots/04.png
+- screenshots/05.png
+- screenshots/06.png
