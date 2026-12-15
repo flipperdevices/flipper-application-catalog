@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/FloppaKing356/flipper-rainbow-led
-    commit_sha: 930535fe0d511162afeb7bfd4d4a55619310280e
+    commit_sha: b927f67caae871215d4c2ef6ba0b202304522196
 description: "@README.md"
 changelog: "@CHANGELOG.txt"
 screenshots:
