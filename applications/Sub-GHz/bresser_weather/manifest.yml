@@ -1,0 +1,12 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/vindolin/flipperzero-bresser-weather.git
+    commit_sha: f553d2e62d5a2968a6d6fe520450f7d42fad6e9a
+short_description: Scan Bresser 868 MHz weather stations
+description: "@docs/description.md"
+changelog: "@docs/changelog.md"
+screenshots:
+  - screenshots/ss0.png
+  - screenshots/ss1.png
+  - screenshots/ss2.png
