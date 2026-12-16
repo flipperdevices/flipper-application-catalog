@@ -1,0 +1,12 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/SNOWDIABLO/flipper-claude-dolphin.git
+    commit_sha: bff9fe8b85c957d2951100d13d5074a1ae802729
+short_description: A story + quiz game: Claude falls inside a Flipper and must find the exit.
+description: "@./docs/description.md"
+changelog: "@./docs/changelog.md"
+screenshots:
+  - screenshots/ss0.png
+  - screenshots/ss1.png
+  - screenshots/ss2.png
