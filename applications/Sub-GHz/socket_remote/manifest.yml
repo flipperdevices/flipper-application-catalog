@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/grafjan/socket_remote.git
-    commit_sha: d9fc6fa1f7c47568a6c1f0a37c75a3fba5b2fd12
+    commit_sha: 3c75a18553710656a3919c4d1dd1d4c3fd189974
 
 short_description: 433.92 MHz five-DIP socket remote
 description: "@catalog_description.md"
@@ -11,7 +11,5 @@ changelog: "@changelog.md"
 screenshots:
   - screenshots/00_Menu.png
   - screenshots/01_CreateRemote.png
-  - screenshots/02_UniversalRemote.png
-  - screenshots/03_AnalyzeSender.png
-  - screenshots/04_AnalyzeReceiver.png
-  - screenshots/05_CustomRemote.png
+  - screenshots/02_AnalyzeSender.png
+  - screenshots/03_AnalyzeReceiver.png
