@@ -1,0 +1,14 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/lazerduck/underclock.git
+    commit_sha: 4fc89d2a99fba5fd2d3f7e3430cd04c049696944
+description: "@description.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/furnace.png
+  - screenshots/courier.png
+  - screenshots/blink.png
+  - screenshots/workshop.png
+  - screenshots/field_guide.png
+  - screenshots/first_run.png
