@@ -1,0 +1,12 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/xnl-h4ck3r/flipper.git
+    commit_sha: 10e6e4bdd464a10698d18e360eeb52d3a1f16c47
+description: "@.catalog/README.md"
+changelog: "@.catalog/CHANGELOG.md"
+screenshots:
+  - .catalog/screenshots/1-drill.png
+  - .catalog/screenshots/2-answer.png
+  - .catalog/screenshots/3-chart.png
+  - .catalog/screenshots/4-menu.png
