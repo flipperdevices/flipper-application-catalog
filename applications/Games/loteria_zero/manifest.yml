@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/databrainsco/Loteria_Zero.git
-    commit_sha: b64ad6dd5eaff82f48d13629112c92376c8583c8
+    commit_sha: 36509b7045aaa364aa6d823fcbb7321e576b3163
 
 description: "@docs/description.md"
 changelog: "@docs/changelog.md"
