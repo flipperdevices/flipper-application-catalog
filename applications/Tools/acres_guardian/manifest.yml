@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/thelandboss/acres_guardian.git
-    commit_sha: a0cf0dd3225e1e36cf48135e589e478797e7878a
+    commit_sha: c3af386ac8512950a71cac5c1cbc59c466721aff
 screenshots:
   - screenshots/ss0.png
   - screenshots/ss1.png
