@@ -1,0 +1,19 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/thelandboss/acres_guardian.git
+    commit_sha: a0cf0dd3225e1e36cf48135e589e478797e7878a
+screenshots:
+  - screenshots/ss0.png
+  - screenshots/ss1.png
+  - screenshots/ss2.png
+  - screenshots/ss3.png
+  - screenshots/ss4.png
+changelog: "@./docs/changelog.md"
+short_description: Free defensive scanner. Finds nearby radio transmitters, possible jamming, NFC and 125 kHz card readers, IR remotes, and with an ESP32 Marauder board trackers, skimmers and drones. Listens only.
+description: "@./docs/description.md"
+name: ACRES Guardian
+id: acres_guardian
+category: Tools
+version: "1.7"
+author: H.E. Alex Judah
