@@ -1,0 +1,18 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/kyotoplaya/gotchiflip.git
+    commit_sha: "3c2fb4c4b5688cbb57f386c430ae5dc4ddda4cf2"
+    subdir: flipper_app
+description: "@README.md"
+changelog: "@CHANGELOG.md"
+screenshots:
+  - screenshots/main.png
+  - screenshots/hs_list.png
+  - screenshots/ap_list.png
+  - screenshots/target.png
+  - screenshots/settings.png
+  - screenshots/blacklist.png
+  - screenshots/log.png
+  - screenshots/confirm_attack.png
+  - screenshots/confirm_auto.png
