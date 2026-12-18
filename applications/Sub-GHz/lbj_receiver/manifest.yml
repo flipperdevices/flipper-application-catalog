@@ -1,0 +1,11 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/shauntsung/lbj_receiver.git
+    commit_sha: f1c27dd3c776613f9444f23ff5c4561be429578c
+description: "@docs/description.md"
+changelog: "@docs/changelog.md"
+screenshots:
+  - screenshots/list.png
+  - screenshots/detail.png
+  - screenshots/settings.png
