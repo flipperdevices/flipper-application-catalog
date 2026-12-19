@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Kookiejarz/flipper-app-grid.git
-    commit_sha: 8ae62fc23d473cfb12720a93aea733e1e33c6bd5
+    commit_sha: 3d0c3d1ae9cbafb78da78ffa17a66bfda654cdef
     subdir: app
 description: "@./docs/description.md"
 changelog: "@./docs/changelog.md"
