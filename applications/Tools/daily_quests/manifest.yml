@@ -1,0 +1,14 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/komorowskiadam/Flipper-Daily-Quests.git
+    commit_sha: a8e111fdaf9e79e84dc7593e6f369d854de64ff5
+short_description: Daily quests with XP and leveling
+description: "@README.md"
+changelog: "@changelog.md"
+author: "Komorowski Adam"
+screenshots:
+  - screenshots/1.png
+  - screenshots/2.png
+  - screenshots/3.png
+  - screenshots/4.png
