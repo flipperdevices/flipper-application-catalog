@@ -1,0 +1,10 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/guidovicino/flipper-ble-page-turner.git
+    commit_sha: 80bc13991b4a9650052068864ee283e97ee34feb
+description: "@docs/catalog.md"
+changelog: "@CHANGELOG.md"
+screenshots:
+  - screenshots/flp0.png
+  - screenshots/flp1.png
