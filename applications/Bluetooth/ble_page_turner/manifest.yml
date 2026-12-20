@@ -1,18 +1,10 @@
-## Manifest for the Flipper Apps Catalog PR
-## (goes to applications/Bluetooth/ble_page_turner/manifest.yml in the catalog fork)
-## commit_sha must be updated to the HEAD of the source repo at PR time.
-
 sourcecode:
   type: git
   location:
     origin: https://github.com/guidovicino/flipper-ble-page-turner.git
-    commit_sha: 33a0c3495a50c19eb467bea6f8ed359de86f495e
-
-short_description: BLE HID (HOGP) page-turner remote for e-readers (Xteink X4 Pro, Kobo, PocketBook) and any Bluetooth-keyboard host
-
-description: "@README.md"
+    commit_sha: 80bc13991b4a9650052068864ee283e97ee34feb
+description: "@docs/catalog.md"
 changelog: "@CHANGELOG.md"
-
 screenshots:
   - screenshots/flp0.png
   - screenshots/flp1.png
