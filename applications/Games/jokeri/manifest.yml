@@ -1,0 +1,15 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/georgegach/Flipper.Jokeri.git
+    commit_sha: 6695d68d436a907f8df108b83c90161486690aec
+changelog: "@./CHANGELOG.md"
+description: "@./catalog/description.md"
+screenshots:
+  - "./screenshots/bid-landscape.png"
+  - "./screenshots/table-portrait.png"
+  - "./screenshots/joker-portrait.png"
+  - "./screenshots/bid-portrait.png"
+  - "./screenshots/table-landscape.png"
+  - "./screenshots/standings-landscape.png"
+  - "./screenshots/splash-portrait.png"
