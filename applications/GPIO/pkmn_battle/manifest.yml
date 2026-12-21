@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/cycalo/Flipper-Zero-Game-Boy-Pokemon-Battle.git
-    commit_sha: 723f450858eb698d1f632461d397b72acad557c0
+    commit_sha: fe013d227c1f0a6fe458ba644d965f274070f429
 description: "@README_catalog.md"
 changelog: "@changelog.md"
 screenshots:
