@@ -1,0 +1,13 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/anubisdarkwatch/Argus.git
+    commit_sha: dbf0084f09d3e5ed82294162180f0ed996d6b1c1
+    subdir: firmware/flipper_zero
+description: "@./README.md"
+changelog: "@./CHANGELOG.md"
+screenshots:
+  - screenshots/01_splash.png
+  - screenshots/02_send.png
+  - screenshots/03_geiger.png
+  - screenshots/04_fax.png
