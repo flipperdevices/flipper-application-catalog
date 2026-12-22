@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/jfoboss/flipper-atomic-oracle.git
-    commit_sha: 4b2de35ac46b98fae35a8f7bdc23c25ad01a5022
+    commit_sha: 601aa67bc1b66ea0390b6f2a47e05341036afd81
 description: "@./docs/README.md"
 changelog: "@./docs/changelog.md"
 screenshots:
