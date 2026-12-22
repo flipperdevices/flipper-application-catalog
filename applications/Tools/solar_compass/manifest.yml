@@ -1,0 +1,14 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/iliakvit/solar_compass.git
+    commit_sha: b7e1a664ecafe6e8ec8191f238399c773435fa3e
+short_description: Find cardinal directions using the Sun
+description: "@docs/catalog_description.md"
+changelog: "@docs/changelog.md"
+screenshots:
+  - docs/screenshots/01_main_menu.png
+  - docs/screenshots/02_settings.png
+  - docs/screenshots/03_aiming.png
+  - docs/screenshots/04_compass_rose.png
+  - docs/screenshots/05_info.png
