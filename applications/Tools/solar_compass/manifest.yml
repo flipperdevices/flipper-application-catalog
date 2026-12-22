@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/iliakvit/solar_compass.git
-    commit_sha: b7e1a664ecafe6e8ec8191f238399c773435fa3e
+    commit_sha: 2acef0e42298357ddfbdbf81e0e6c8b22e3f5bac
 short_description: Find cardinal directions using the Sun
 description: "@docs/catalog_description.md"
 changelog: "@docs/changelog.md"
