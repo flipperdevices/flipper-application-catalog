@@ -1,0 +1,12 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/runestone74/flipper-bitchat-stock.git
+    commit_sha: 3198b152f7573a31443383df3c5d56c1bd445b18
+description: "@docs/description.md"
+changelog: "@CHANGELOG.md"
+screenshots:
+  - screenshots/01_waiting.png
+  - screenshots/02_chat.png
+  - screenshots/03_keyboard.png
+  - screenshots/04_menu.png
