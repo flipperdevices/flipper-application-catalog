@@ -1,1 +1,20 @@
-804583448802d3713dccaf48390eb4f05c220192
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/dasander87/timer_clock.git
+    commit_sha: 0a69065de040f38dc7aa904d69f1ba888a488e48
+short_description: Count-up and count-down timer clock
+description: |
+  A lightweight timer clock app for Flipper Zero supporting both count-up (stopwatch) and count-down timer modes.
+
+  Features:
+  - Switch between Count Up (stopwatch) and Count Down modes with Left/Right
+  - Edit countdown duration (HH:MM:SS) directly on device with Up
+  - Start/Pause with OK and Reset with Down
+  - Keep display backlight on while the timer is running
+  - LED, vibration, and sound alert when countdown reaches zero
+changelog: |
+  1.0: Initial release
+author: GreyhoundPicking
+screenshots:
+  - ./screenshots/main.png
