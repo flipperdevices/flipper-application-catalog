@@ -1,0 +1,14 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/barismert98/remote-doctor.git
+    commit_sha: b4addcf2b488471953f3148c7f49417ffad813a4
+short_description: Check if an infrared remote is healthy, listen-only
+description: "@README.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/menu.png
+  - screenshots/buttons.png
+  - screenshots/hold.png
+  - screenshots/healthy.png
+  - screenshots/worn.png
