@@ -1,0 +1,11 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/PaulTimmins/Flipper-LoRa-Detect-RX.git
+    commit_sha: 0e6fc52cf140e749b7b9903cbc72db6c370af24d
+    subdir: app
+short_description: Receive-only LoRa activity and mesh packet viewer
+description: "@docs/description.md"
+changelog: "@docs/changelog.md"
+screenshots:
+  - screenshots/ss0.png
