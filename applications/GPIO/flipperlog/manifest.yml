@@ -1,0 +1,19 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/KostaD02/FlipperLog.git
+    commit_sha: 046457e820c4c13e8ed95c0e8ddbcfc95a7c288f
+    subdir: flipper-app
+description: "@README.md"
+changelog: "@./docs/CHANGELOG.md"
+screenshots:
+  - screenshots/connected-2.png
+  - screenshots/waiting-for-data.png
+  - screenshots/connected-3.png
+  - screenshots/disconnected.png
+  - screenshots/panel-device.png
+  - screenshots/panel-hidden.png
+  - screenshots/menu.png
+  - screenshots/settings-1.png
+  - screenshots/log-saved.png
+  - screenshots/help-1.png

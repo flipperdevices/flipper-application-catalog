@@ -1,0 +1,16 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/koloideal/FlipJump.git
+    commit_sha: 98f515d61fc80fd2799b7cb9cc5ee8a913567abb
+    subdir: c
+short_description: Doodle Jump adaptation in vertical orientation.
+description: |
+  Endless jumper for Flipper Zero with infinite difficulty scaling,
+  10 unlockable skins, enemies, shooting and persistent saves.
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/menu.png
+  - screenshots/game.png
+  - screenshots/skins.png
+  - screenshots/settings.png

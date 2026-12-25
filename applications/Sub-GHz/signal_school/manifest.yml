@@ -1,0 +1,16 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/barismert98/signal-school.git
+    commit_sha: 11a09ec6aa8c79af550ae85255feaaed1b0de9c3
+short_description: Press a Sub-GHz remote and see what it sends and why it can or cannot be copied
+description: "@README.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/receiver.png
+  - screenshots/summary.png
+  - screenshots/bits.png
+  - screenshots/pulses.png
+  - screenshots/why.png
+  - screenshots/compare.png
+  - screenshots/live.png

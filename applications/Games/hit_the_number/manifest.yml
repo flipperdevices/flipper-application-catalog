@@ -1,0 +1,13 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/ad2120/Hit-the-Number.git
+    commit_sha: 8b861fd3863be46705cc54a84036004ab7ed36cd
+description: "@README.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/01.png
+  - screenshots/02.png
+  - screenshots/03.png
+  - screenshots/04.png
+  - screenshots/05.png
