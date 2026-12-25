@@ -1,0 +1,11 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Aspenini/Flipper-Zero-MIDI-Player.git
+    commit_sha: a3f551fd208b15fb7ec45e5ddf50517e51daa985
+short_description: Play MIDI files through the built-in speaker
+description: "@.catalog/README.md"
+changelog: "@.catalog/changelog.md"
+screenshots:
+  - .catalog/screenshots/1.png
+  - .catalog/screenshots/2.png
