@@ -1,0 +1,13 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/HedgDifuse/flipper-doom.git
+    commit_sha: a28fa66b62faf207eb5364f00315ac3760a0567f
+short_description: Real Doom engine running from RAM, made from your own doom1.wad
+description: "@docs/catalog.md"
+changelog: "@docs/changelog.md"
+screenshots:
+  - screenshots/ss0.png
+  - screenshots/ss1.png
+  - screenshots/ss2.png
+  - screenshots/ss3.png
