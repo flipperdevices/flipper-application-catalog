@@ -1,0 +1,11 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/abehs/flashcards.git
+    commit_sha: f1c36c84f2da76fa6267d836e62f04ad5aac21d7
+    subdir: flashcards
+description: "@README.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/1_card.png
+  - screenshots/2_overview.png
