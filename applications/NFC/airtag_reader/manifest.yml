@@ -1,0 +1,10 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Kryptoxic/AirtagReader.git
+    commit_sha: 241fda0c127a6f9ea45431407a62ed0f4c4abe1e
+description: "@docs/description.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/result.png
+  - screenshots/read.png
