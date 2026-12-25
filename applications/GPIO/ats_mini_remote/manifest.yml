@@ -1,0 +1,14 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/speculatrix/flipper_mini_ats.git
+    subdir: flipper_app
+    commit_sha: 717363dbca8f3d71b9e7e7f9396d37fdc32b35d1
+short_description: Control an ATS-Mini receiver over Wi-Fi via the Wi-Fi devboard
+description: "@README.md"
+changelog: "@CHANGELOG.md"
+screenshots:
+  - screenshots/remote_fm.png
+  - screenshots/remote_lsb.png
+  - screenshots/menu.png
+  - screenshots/app-menu.png
