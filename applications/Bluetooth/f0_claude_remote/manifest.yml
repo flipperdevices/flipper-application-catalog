@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/petr-korobeinikov/f0-claude-remote.git
-    commit_sha: d262c2955bee12fb4ec1c6be1d8a1852ea64baf6
+    commit_sha: 21fa1b3ac56b8d116a670029e3230cb038d2a520
 description: "@.catalog/description.md"
 changelog: "@.catalog/changelog.md"
 screenshots:
