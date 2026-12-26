@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/tommfr38/claude-viewer.git
-    commit_sha: 78c087242209ab653ebee834ee4ca6bf66629c28
+    commit_sha: b8d64f2df46b7aacc20b93dc3ec48edd2f24ad39
 short_description: "Your Claude plan limits and reset countdowns. Needs a free helper on your computer."
 description: "@docs/description.md"
 changelog: "@changelog.md"
