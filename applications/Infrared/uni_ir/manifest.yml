@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/bcanata/flipper-smart-ir-remote.git
-    commit_sha: 2b1b0293047e6bb1fdc3aa663d02d87b092f4d5e
+    commit_sha: 2bcc68fd134c60fe19e88bd1d87057aa71f7e8e9
 description: "@./docs/catalog/description.md"
 changelog: "@./docs/catalog/changelog.md"
 screenshots:
