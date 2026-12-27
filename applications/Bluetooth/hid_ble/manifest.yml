@@ -5,14 +5,19 @@ sourcecode:
     location:
         origin: https://github.com/fidian/flipper-hid-app.git
         ## Put the full commit SHA of the commit with the app's code you want to submit
-        commit_sha: f4a4c3e663838a2f1363f638b3366d4e03b78d79
+        commit_sha: 24ad04be9fcc0bfb94b4292a9524321a7453b2dc
 description: "@README.md"
 changelog: "@CHANGELOG.md"
 screenshots:
     - screenshots/main-menu.png
-    - screenshots/keynote.png
+    - screenshots/keyboard-german.png
     - screenshots/keyboard.png
+    - screenshots/keyboard-german-shift.png
+    - screenshots/keyboard-german-altgr.png
+    - screenshots/keyboard-layout.png
+    - screenshots/keynote.png
     - screenshots/media.png
+    - screenshots/media-android.png
     - screenshots/apple-music-macos.png
     - screenshots/movie.png
     - screenshots/mouse.png
@@ -21,4 +26,3 @@ screenshots:
     - screenshots/mouse-jiggler.png
     - screenshots/mouse-jiggler-stealth.png
     - screenshots/push-to-talk-1.png
-    - screenshots/push-to-talk-2.png
