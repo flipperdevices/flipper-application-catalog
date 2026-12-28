@@ -1,0 +1,14 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/DuskEngServices/brightwake-flipper.git
+    commit_sha: a453056e9c7b621da6f2d829d6ba24403d018306
+short_description: "Trade, haul, mine and fight across 64 star systems in a small ship of your own, in 3D."
+description: "@docs/description.md"
+changelog: "@docs/changelog.md"
+screenshots:
+  - "screenshots/2_fight.png"
+  - "screenshots/5_raider.png"
+  - "screenshots/4_map.png"
+  - "screenshots/3_station.png"
+  - "screenshots/1_title.png"
