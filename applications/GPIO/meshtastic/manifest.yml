@@ -1,0 +1,15 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/meshtastic/meshtastic-flipper.git
+    commit_sha: 66e329e8a3cdc02093d162b4534e620da1da6493
+description: "@docs/description.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/catalog/home.png
+  - screenshots/catalog/messages.png
+  - screenshots/catalog/map.png
+  - screenshots/catalog/huddle.png
+  - screenshots/catalog/badge.png
+  - screenshots/catalog/nodes.png
+  - screenshots/catalog/node.png
