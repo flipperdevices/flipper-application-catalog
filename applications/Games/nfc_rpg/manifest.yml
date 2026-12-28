@@ -1,0 +1,14 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/mattwhite7982/flipper_rpg.git
+    commit_sha: 993a5b0e8e5501538652dd0d2098cd8d515ebead
+short_description: Turn real-world NFC tags into XP, loot, and epic boss battles!
+description: "@./README.md"
+changelog: "@./CHANGELOG.md"
+author: YOUR_NAME_OR_HANDLE
+screenshots:
+  - ./Screenshots/Screenshot-20261214-161244.png
+  - ./Screenshots/Screenshot-20261214-161304.png
+  - ./Screenshots/Screenshot-20261214-161319.png
+  - ./Screenshots/Screenshot-20261214-161337.png
