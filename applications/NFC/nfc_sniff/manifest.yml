@@ -2,12 +2,12 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/zinongli/NFC_Sniff.git
-    commit_sha: 9bf8987af5b3e0c9aef4cabd174f14d0d47bc527
+    commit_sha: 422cebd8c6f0e19e02772989c4a75d672c3666f0
 description: "@README.md"
 changelog: "@CHANGELOG.md"
 screenshots:
-  - screenshots/capture_result.png
-  - screenshots/trace_list.png
-  - screenshots/trace_detail.png
-  - screenshots/select_protocol.png
-  - screenshots/main_menu.png
+  - screenshots/1_capture_result.png
+  - screenshots/2_trace_list.png
+  - screenshots/3_trace_detail.png
+  - screenshots/4_select_protocol.png
+  - screenshots/5_main_menu.png
