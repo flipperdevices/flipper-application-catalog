@@ -3,7 +3,6 @@ sourcecode:
   location:
     origin: https://github.com/barismert98/ir-school.git
     commit_sha: 68975bfd6b3452f255c9427d782f4ecbea7c657c
-short_description: Point a remote at your Flipper and learn what it sends
 description: "@README.md"
 changelog: "@changelog.md"
 screenshots:
