@@ -1,0 +1,10 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/WildBoar-Lab/WildBoar-Lab.git
+    commit_sha: bf0e2340c8a15be8c3ccbc8f640d901a9977b343
+description: "@docs/catalog-description.md"
+changelog: "@docs/catalog-changelog.md"
+screenshots:
+  - docs/screenshots/wildboar-lab-calc.png
+  - docs/screenshots/wildboar-lab-scan.png

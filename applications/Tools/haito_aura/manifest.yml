@@ -1,0 +1,12 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/alainszerdahelyi/haito-aura.git
+    commit_sha: 19a2816590fc50f36bdd1683fe8432dc6eef3eb2
+description: "@docs/catalog.md"
+changelog: "@docs/changelog.md"
+screenshots:
+  - screenshots/aura-menu.png
+  - screenshots/aura-subghz.png
+  - screenshots/aura-locator.png
+  - screenshots/aura-info.png

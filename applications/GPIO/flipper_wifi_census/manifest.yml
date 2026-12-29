@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Endika/flipper-wifi-census.git
-    commit_sha: 772c5630c4eaeb247d73761a4fee9328f5276daa
+    commit_sha: 4b90bc74acbacca39dab03e64bbc78dcf79be274
 description: |
   WiFi Census listens for the probe requests phones and laptops broadcast while looking for
   known networks. Nothing is transmitted and nothing is connected to: the ESP32 Marauder board
@@ -31,9 +31,11 @@ description: |
   for. Anything weaker is counted and reported as not crossable rather than guessed at.
 
   Requires an ESP32 board running Marauder on the GPIO header.
-author: Endika
-version: 0.1.31
 changelog: |
+  ## 0.1.33
+  - Rebuilt for firmware 1.5.1 (API 88.2).
+  - The known-devices list no longer reuses stale memory when it has not been loaded.
+
   ## 0.1.31
   - First catalog listing: live scan, captures, compare, merge, pcap import, known devices,
     capture summary with an honest phone-count range, and host tools for a laptop.

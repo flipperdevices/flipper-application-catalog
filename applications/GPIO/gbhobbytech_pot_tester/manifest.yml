@@ -1,0 +1,39 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/gbhobbytech/flipper-pot-tester.git
+    commit_sha: 44cc77a12f71049a7f4a1e3d169f1f69f596cbb8
+
+description: |
+  Pot Tester is an Enlighten Tech diagnostic tool for testing
+  passive potentiometers using three GPIO connections.
+
+  ## Features
+
+  - Live graphical position and equivalent voltage display.
+  - Three-pass sweep analysis with diagnostic results.
+  - Estimated resistance and taper identification.
+  - Persistent instrument calibration.
+  - Activity-based automatic backlight control.
+  - Built-in connection and operating guides.
+
+  ## Connections
+
+  - Pin 6 (PB2): Outer terminal / VCC side.
+  - Pin 7 (PC3): Analogue wiper.
+  - Pin 8 (GND): Other outer terminal.
+
+  Test isolated, unpowered potentiometers only.
+  Do not apply external voltage.
+
+  Resistance and diagnostic results are estimates.
+
+changelog: "@CHANGELOG.md"
+
+screenshots:
+  - screenshots/LiveTest.png
+  - screenshots/MainMenu.png
+  - screenshots/SweepAnalysis.png
+  - screenshots/IdentifyPot.png
+  - screenshots/Calibration.png
+  - screenshots/Help.png
