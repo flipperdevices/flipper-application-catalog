@@ -1,0 +1,9 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/tommfr38/claude-viewer.git
+    commit_sha: b8d64f2df46b7aacc20b93dc3ec48edd2f24ad39
+description: "@docs/description.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/ss0.png
