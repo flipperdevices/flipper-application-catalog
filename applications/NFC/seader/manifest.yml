@@ -2,13 +2,14 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/bettse/seader.git
-    commit_sha: 287c7ce6bfacbe6179e3cf80bd5924f8a89cc3d8
+    commit_sha: 896f1125114e7c82ddaf90c23a7b4f54ad359233
 short_description: "Allows for reading credential from HID iClass, iClass SE, Desfire EV1/EV2, and Seos"
 description: |
   Allows for reading credential from HID iClass, iClass SE, MFC SE, Desfire EV1/EV2, and Seos. Credentials can be saved in an agnostic format, or as various Flipper formats (Prox, MFC, iClass, iClass SR), depending on the original type.
   Requires addon: UART to mini-SIM adapter and HID SAM. 
   See full readme for wiring and more information: https://github.com/bettse/seader/blob/main/readme.md
 changelog: "@.catalog/changelog.md"
+id: "seader"
 screenshots:
   - .catalog/screenshots/menu.png
   - .catalog/screenshots/pacs.png
