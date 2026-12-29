@@ -3,7 +3,6 @@ sourcecode:
   location:
     origin: https://github.com/rox4H/flipperzero-i2c.git
     commit_sha: 276b5796157775bd74c294f2b376a4a23670dbc9
-short_description: Test and control I2C LCD and OLED displays
 description: "@docs/description.md"
 changelog: "@docs/changelog.md"
 screenshots:
