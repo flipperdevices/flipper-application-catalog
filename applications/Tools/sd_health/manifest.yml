@@ -1,0 +1,14 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/NoFussIT/sd_health.git
+    commit_sha: a3860dca116b5b0278c6cbc0bccbef0a3322118d
+description: "@docs/description.md"
+changelog: "@docs/changelog.md"
+screenshots:
+  - screenshots/2_menu.png
+  - screenshots/4_result.png
+  - screenshots/3_progress.png
+  - screenshots/1_splash.png
+  - screenshots/5_confirm.png
+  - screenshots/6_about.png
