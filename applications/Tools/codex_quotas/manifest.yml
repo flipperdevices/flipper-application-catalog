@@ -4,7 +4,6 @@ sourcecode:
     origin: https://github.com/MrOlim7/codex-quotas-flipper.git
     commit_sha: a310cd8844b5f6f1bf6d5d44db089735df76fa23
     subdir: source/flipper
-short_description: Shared ChatGPT and Codex quota
 description: "@catalog/description.md"
 changelog: "@catalog/changelog.md"
 screenshots:
