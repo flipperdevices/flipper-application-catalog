@@ -3,7 +3,6 @@ sourcecode:
   location:
     origin: https://github.com/lordbuffcloud/flipper-ck42x-passvault.git
     commit_sha: 61c30e845131d90d644b747fd4247c2b1ad21077
-short_description: CK42X.com encrypted password vault with a D-pad combo lock, password generator and opt-in HID typing.
 description: "@catalog_description.md"
 changelog: "@catalog_changelog.md"
 screenshots:
