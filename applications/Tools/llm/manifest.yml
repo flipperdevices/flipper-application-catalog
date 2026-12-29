@@ -1,0 +1,18 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/goabonga/flipper-llm.git
+    commit_sha: fe3e0756703d1d2e052866f35794f8712c516405
+description: "@docs/catalog/description.md"
+changelog: |
+  v0.1:
+  - **inference**: run tiny language models
+  - **model**: add the models of eleven subjects
+  - **app**: write questions as the models learnt them
+  - **app**: add a keyboard with a space key
+  - **app**: ask questions to the models
+screenshots:
+  - docs/screenshots/answer.png
+  - docs/screenshots/models.png
+  - docs/screenshots/question.png
+  - docs/screenshots/rolling-code.png
