@@ -2,11 +2,10 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Invizabel/VolorSavanna
-    commit_sha: 86be8fecaeccedb87b13180edbbb61e8b2f326b7
+    commit_sha: 12521ed2c3990c1b24c4dbfd231ea9192f02d386
     subdir: "Volor Savanna/FlipperZero"
 short_description: "A text adventure game"
 changelog: "@./docs/changelog.md"
 description: "A text adventure game that takes you to the African Savanna! Type 'E' to exit the game at any time!"
 screenshots:
   - screenshots/screenshot.png
-version: 1.0
