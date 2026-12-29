@@ -1,0 +1,11 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/smplesco/elementle-flipper.git
+    commit_sha: 444576ab99ece272d77482f27b774b9045c51c2e
+description: "@README.md"
+changelog: "@CHANGELOG.md"
+screenshots:
+  - screenshots/1.png
+  - screenshots/2.png
+  - screenshots/3.png
