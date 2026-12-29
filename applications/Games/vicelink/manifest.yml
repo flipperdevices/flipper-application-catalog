@@ -1,0 +1,15 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Crepach/VICE-link.git
+    commit_sha: 04d63ac4ed2d0d905a854d5fa1180b2fed323781
+    subdir: flipper
+description: "@README.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/roles.png
+  - screenshots/home.png
+  - screenshots/chat.png
+  - screenshots/local.png
+  - screenshots/trip.png
+  - screenshots/menu.png

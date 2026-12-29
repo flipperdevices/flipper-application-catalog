@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/smolbun/flipper-cepas.git
-    commit_sha: aa4eeaec195cd9097215b4d6956cc2dace743937
+    commit_sha: cab24674fdd9557a7b227acd687cf9beb098dec5
 description: "@docs/catalog_description.md"
 changelog: "@CHANGELOG.md"
 screenshots:
@@ -11,3 +11,5 @@ screenshots:
   - screenshots/3_history_next.png
   - screenshots/4_detail.png
   - screenshots/5_scan.png
+  - screenshots/6_menu.png
+  - screenshots/7_main_menu.png
