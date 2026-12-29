@@ -1,0 +1,20 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/JuanLassoVelasco/fliplock.git
+    commit_sha: fee0c97f9b466fd02182d5ffdb8b22df5aa2e42d
+
+description: "@./.flipcorg/gallery/README.md"
+changelog: "@./.flipcorg/gallery/CHANGELOG.md"
+
+screenshots:
+  - ".flipcorg/gallery/flpr-2026-12-09-13-05-34.png"
+  - ".flipcorg/gallery/flpr-2026-12-09-13-06-45.png"
+  - ".flipcorg/gallery/flpr-2026-12-09-13-07-35.png"
+  - ".flipcorg/gallery/flpr-2026-12-09-13-42-30.png"
+  - ".flipcorg/gallery/flpr-2026-12-09-13-43-01.png"
+  - ".flipcorg/gallery/flpr-2026-12-09-13-52-03.png"
+  - ".flipcorg/gallery/flpr-2026-12-09-13-57-57.png"
+
+
+
