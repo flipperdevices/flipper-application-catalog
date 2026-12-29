@@ -1,0 +1,9 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/vkjellander/ir_catcher.git
+    commit_sha: db3f9f916d075c79327a6ef32784f88047a655e0
+description: "@docs/description.md"
+changelog: "@docs/changelog.md"
+screenshots:
+  - screenshots/ss0.png
