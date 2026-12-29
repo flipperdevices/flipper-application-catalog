@@ -1,0 +1,16 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/nikheal25/flipper-agent-bridge.git
+    commit_sha: 30c487a0979c04502e96cb45c7010fdeb1907e01
+    subdir: fap
+short_description: Messages and questions from AI agents on your computer, over Bluetooth
+description: "@catalog/description.md"
+changelog: "@catalog/changelog.md"
+screenshots:
+  - catalog/screenshots/home-list.png
+  - catalog/screenshots/permission.png
+  - catalog/screenshots/question.png
+  - catalog/screenshots/tab-now.png
+  - catalog/screenshots/tab-stats.png
+  - catalog/screenshots/tab-queue.png
