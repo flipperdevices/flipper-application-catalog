@@ -1,0 +1,10 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/mtoolstec/fz-meshtalk.git
+    commit_sha: 4fdd1923552f620de8f54a657d2ced00f8ca1bab
+short_description: Meshtastic and MeshCore chat over GPIO UART
+description: '@CATALOG.md'
+changelog: '@CHANGELOG.md'
+screenshots:
+  - images/01.png
