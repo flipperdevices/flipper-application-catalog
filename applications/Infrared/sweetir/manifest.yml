@@ -1,0 +1,20 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/sweetpalma/sweetir.git
+    commit_sha: 4a470993b22d5b3512f1b28ed834f3155c7ab944
+changelog: "Initial release."
+screenshots:
+  - screenshots/main.png
+  - screenshots/nav.png
+  - screenshots/learn.png
+  - screenshots/about.png
+description: |
+  A cute remote to control televisions with your Flipper Zero. Simple interface, intuitive controls, and no extra bloat.
+
+  ## Features
+
+  - Loads straight into your last used remote
+  - Compatible with the built-in infrared app
+  - Includes both primary controls (Power, Mute, Volume, Channel) and navigation (Input, D-Pad, Back, Menu)
+  - Blinks with LED cutely
