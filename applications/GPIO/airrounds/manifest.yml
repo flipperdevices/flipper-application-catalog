@@ -1,0 +1,41 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/pavelzaitsau/airrounds.git
+    commit_sha: 400850ce13571a8548122ff9c6e14c3fb74e4c1f
+    subdir: flipper
+
+description: "@docs/README.md"
+
+changelog: |
+  ## 0.4.1
+  - No change on the device. The catalog description no longer uses inline code, which the catalog rejects.
+
+  ## 0.4
+  - No change on the device. The release tightens the build's quality checks.
+
+  ## 0.3
+  - Save a round to the Flipper microSD card when the Devboard has no card.
+  - Relicense under GPL-3.0-only.
+  - Keep Flash board hardware in the menu when the board stops answering, so it can be reflashed.
+  - Fix the flash verify on the ESP32-S2.
+  - Show button hints as standard pictograms.
+
+  ## 0.2
+  - Add a restricted capture mode beside Beacon.
+  - Flash the companion firmware to the Devboard from the app.
+  - Check the Devboard microSD card, radio, and receive path with Test board.
+  - Block Scan and Capture when the Devboard has no microSD card.
+  - Package the app for the Flipper application catalog.
+  - Show the capture type on the capture screen.
+  - Accept every hashcat message pair in the EAPOL check.
+
+  ## 0.1
+  - First release: passive beacon capture to the Devboard SD card.
+
+screenshots:
+  - screenshots/01-menu.png
+  - screenshots/02-scanning.png
+  - screenshots/03-networks.png
+  - screenshots/04-capture.png
+  - screenshots/05-about.png
