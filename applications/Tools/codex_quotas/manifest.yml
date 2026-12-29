@@ -1,0 +1,12 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/MrOlim7/codex-quotas-flipper.git
+    commit_sha: be679a4d84b418dfd5f83b00ed01ff86117e8555
+    subdir: source/flipper
+short_description: Work and Codex usage over USB
+description: "@catalog/description.md"
+changelog: "@catalog/changelog.md"
+screenshots:
+  - catalog/quotas.png
+  - catalog/reset.png

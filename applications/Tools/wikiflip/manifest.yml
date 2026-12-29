@@ -1,0 +1,14 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/RogerF5-Security/WikiFlip.git
+    commit_sha: 5c94ae1b79be61e44686de6f46599a78ce3b97da
+
+description: "@./docs/catalog_description.md"
+changelog: "@./docs/changelog.md"
+screenshots:
+  - screenshots/Screenshot-20260615-104416.png
+  - screenshots/Screenshot-20260615-104508.png
+  - screenshots/Screenshot-20260721-152045.png
+  - screenshots/Screenshot-20260721-152113.png
+  - screenshots/Screenshot-20260721-152128.png
