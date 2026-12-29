@@ -1,0 +1,12 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/IdontexistVX/pokeuds-gift.git
+    commit_sha: 7e89ff087cff441c9c59a7babb52520a0d1ae627
+    subdir: flipper_app
+description: "@README_catalog.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/1.png
+  - screenshots/2.png
+  - screenshots/3.png
