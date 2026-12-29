@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/NoFussIT/sd_health.git
-    commit_sha: 49e6bb26108f77da4d6963a15567c87875cede52
+    commit_sha: 8b2be4654b1ca31f52a62dd40ab985991f314c99
 description: "@docs/description.md"
 changelog: "@docs/changelog.md"
 screenshots:
@@ -12,5 +12,6 @@ screenshots:
   - screenshots/8_history.png
   - screenshots/9_qr.png
   - screenshots/10_nfc.png
+  - screenshots/12_full_setup.png
   - screenshots/5_confirm.png
   - screenshots/6_about.png
