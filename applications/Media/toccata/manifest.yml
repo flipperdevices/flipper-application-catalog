@@ -4,7 +4,6 @@ sourcecode:
     origin: https://github.com/x-manu/flipper.git
     commit_sha: f6648478f940684a031c83d20f126b3b8dc5f73e
     subdir: toccata
-short_description: "Bach, Toccata and Fugue in D minor, BWV 565"
 description: "@README.md"
 changelog: "@changelog.md"
 screenshots:
