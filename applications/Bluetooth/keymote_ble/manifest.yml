@@ -1,0 +1,26 @@
+id: keymote_ble
+sourcecode:
+    type: git
+    location:
+        origin: https://github.com/fidian/flipper-hid-app.git
+        commit_sha: bf43f54dcc85f3a9fecf8e554536ce195bbe341f
+description: "@README.md"
+changelog: "@CHANGELOG.md"
+screenshots:
+    - screenshots/main-menu.png
+    - screenshots/keyboard-german.png
+    - screenshots/keyboard.png
+    - screenshots/keyboard-german-shift.png
+    - screenshots/keyboard-german-altgr.png
+    - screenshots/keyboard-layout.png
+    - screenshots/keynote.png
+    - screenshots/media.png
+    - screenshots/media-android.png
+    - screenshots/apple-music-macos.png
+    - screenshots/movie.png
+    - screenshots/mouse.png
+    - screenshots/tiktoc-yt-shorts.png
+    - screenshots/mouse-clicker.png
+    - screenshots/mouse-jiggler.png
+    - screenshots/mouse-jiggler-stealth.png
+    - screenshots/push-to-talk-1.png
