@@ -3,7 +3,6 @@ sourcecode:
   location:
     origin: https://github.com/sweetpalma/sweetir.git
     commit_sha: 4a470993b22d5b3512f1b28ed834f3155c7ab944
-short_description: "A cute remote for your televisions."
 changelog: "Initial release."
 screenshots:
   - screenshots/main.png
