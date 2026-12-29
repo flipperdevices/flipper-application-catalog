@@ -1,0 +1,9 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/GeekyDad4/BitPal.git
+    commit_sha: 4065226bf90a7d787d433b2dd18e272c31c154b1
+description: "@README.md"
+changelog: "@./docs/changelog.md"
+screenshots:
+  - screenshots/ss0.png

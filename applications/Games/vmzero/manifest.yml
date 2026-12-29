@@ -1,0 +1,11 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/bjmc/vmzero.git
+    commit_sha: "cc7fe4e612941d20734374282ddb30aa4d9b0aaf"
+description: "@.catalog/README.md"
+changelog: "@./changelog.md"
+screenshots:
+  - screenshots/splash.png
+  - screenshots/gtpocket.png
+  - screenshots/pintasquest.png
