@@ -2,13 +2,12 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Endika/flipper-trivia-zero.git
-    commit_sha: f6e0dfc62e743d15ae293254d41fd1647d64e772
-short_description: "Bilingual flashcard trivia: random questions with reveal-on-OK, two languages shipped."
+    commit_sha: 8b4b845b71a5729630bf24c7ed58bf67c270694c
 description: |
   Trivia Zero is a bilingual flashcard trivia application for Flipper Zero. It shows random questions one at a time and reveals the answer when you press OK, with anti-repeat history so you don't see the same question twice in a row. The app ships with two embedded question packs (English and Spanish), no SD card copy required, and stores user settings persistently across sessions.
-author: Endika
-version: 0.1.14
 changelog: |
+  0.1.15
+  - rebuild for firmware 1.5.1 (API 88.2)
   0.1.14
   - pack: keep The Artful Dodger untranslated in the Spanish pack
   0.1.13
