@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/RaggedBlade/ZeroFlasher360.git
-    commit_sha: "acab109433c45045e27ab69eaf77ff2ca8e1d6e0"
+    commit_sha: "ff5bd2bda3a6c0e215b176217ab9ba5688e83267"
 description: "@.catalog/README.md"
 changelog: "@.catalog/changelog.md"
 screenshots:
