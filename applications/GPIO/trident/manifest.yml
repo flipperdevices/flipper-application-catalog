@@ -1,0 +1,98 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/at0m-b0mb/Trident-FlipperZero.git
+    commit_sha: ed745dc7984450f7647ae126374dad9820f4ec8f
+short_description: One control surface for a 3-in-1 ESP32 + NRF24 + CC1101 expansion board. Spectrum analyzers, signal finder, Wi-Fi/BLE/Sub-GHz tools.
+description: |
+  Trident drives all three radios of a combined ESP32 + NRF24 + CC1101 expansion board from a single app. Each radio has its own tools — spectrum analyzers, signal finders, packet sniffers — and the ESP32 side provides full Marauder serial CLI coverage with a live scrolling console. Settings persist across runs, and every attack is gated behind a confirmation screen.
+
+  ## ESP32 Marauder
+
+  The ESP32 runs [Marauder](https://github.com/justcallmekoko/ESP32Marauder) firmware over GPIO UART. Trident wraps every Marauder command in a Flipper menu and pipes the output to a live console with a 64-line ring buffer and automatic scrolling.
+
+  - **Wi-Fi** — Scan APs and stations on 2.4 + 5 GHz, channel hop, 8 sniffer types (beacon, deauth, probe, raw, PMKID, WPS, SAE, pwnagotchi), packet-count channel analyzer
+  - **Attacks** — deauth (flood, targeted, list), Beacon spam, AP clone, Rick Roll, Evil Portal (all behind a confirmation gate)
+  - **Bluetooth** — BT sniffer, BLE skimmer, AirTag spoof, BLE spam with 8 targets (Apple, Samsung, Google, Windows, Flipper, Apple Juice, all, random)
+  - **Drone Remote ID** — start/stop/list passive Remote ID monitoring
+  - **GPS and Wardrive** — GPS data, wardrive start/stop
+  - **Tools** — foxhunt, ping scan, recon, CSI motion detection, MAC track, join network, SSID list management
+
+  Console shortcuts: **left** stops the running command, **right** reruns the last command, **long OK** saves the console buffer to the SD card. The footer shows the UART channel and a live line count.
+
+  ## NRF24 2.4 GHz
+
+  The NRF24L01+ is driven over the external SPI bus with CE on pin 6 (PB2).
+
+  - **Spectrum sweep** — a 126-channel bar graph across the entire 2.4 GHz band (2400-2525 MHz) using the RPD (Received Power Detector) bit, with a caret marking the peak channel
+  - **Camp** — lock onto a single channel and watch its hit rate over time, displayed as a live signal-strength meter
+  - **Sniffer** — promiscuous mode with a 3-byte 0xAA sync address, dumping raw packets as hex to the console
+
+  ## CC1101 Sub-GHz
+
+  The CC1101 is accessed through the firmware's subghz_devices API, supporting both the internal radio and an external module.
+
+  - **Three bands** — 300-348 MHz, 387-464 MHz, 779-928 MHz, selectable from Settings or by cycling with left/right on the spectrum view
+  - **Spectrum sweep** — 60-bin analyzer with RSSI readings, peak-channel caret, and frequency/dBm readout in the footer
+  - **Signal finder** — a segmented bar meter with peak-hold tick, big dBm readout, frequency tuning with left/right, and step-size control with up/down
+
+  ## App features
+
+  - **Persistent settings** — UART channel, CC1101 device, Sub-GHz band, autoscroll, attack confirmation, sound, vibro, and LED preferences are saved to the SD card and restored on launch
+  - **Feedback** — haptic, LED, and audible feedback on events, each individually togglable in Settings
+  - **Attack gate** — every transmission command shows a confirmation screen: skull icon, what it will do, and a reminder to test only what you own
+  - **Log to SD** — long-press OK on the console to save the full buffer to a timestamped file
+
+  ## Limitations
+
+  - The ESP32 must be running Marauder firmware. Trident sends serial CLI commands and parses their text output — it is a frontend, not a standalone radio driver.
+  - NRF24 sweep uses the RPD bit, which is a binary above/below-threshold indicator, not a calibrated power measurement.
+  - Sub-GHz sweep resolution depends on the CC1101's RSSI granularity (about 0.5 dB steps).
+
+  For authorised testing and RF exploration on hardware and networks you own.
+changelog: |
+  ## 1.4
+
+  Full Marauder command coverage and four new scene groups.
+
+  - Drone Remote ID monitoring: start, stop, list detected drones
+  - Tools scene: foxhunt, ping scan, recon, CSI motion detection, MAC track, join network
+  - BLE Spam with 8 selectable targets: Apple, Samsung, Google, Windows, Flipper, Apple Juice, all, random
+  - AirTag spoof, SAE sniffer, SSID list management (add, remove, clear)
+  - Scan All (combined AP + station sweep) added to the top of the ESP32 menu
+  - Flattened ESP32 menu: 15 items accessible with a single press instead of nested submenus
+
+  ## 1.3
+
+  Console overhaul and navigation cleanup.
+
+  - Console shortcuts: left stops the running command, right reruns the last command, long OK saves the buffer to the SD card
+  - Auto-list: pressing left after a scan automatically sends the list command and shows results
+  - Footer now shows a live line count alongside the UART channel
+  - Flattened submenus throughout the app for single-tap access to common commands
+  - Fix: send scene crashed on empty input
+  - Fix: NRF24 sniffer used wrong byte count for the 3-byte sync address
+
+  ## 1.2
+
+  - Persistent settings saved to SD card as a versioned binary blob with magic number
+  - Haptic, LED, and sound feedback controls in Settings
+  - Attack confirmation dialog with skull icon and responsible-use reminder
+  - Sub-GHz band cycling from the spectrum view with left/right
+
+  ## 1.1
+
+  - NRF24 spectrum analyzer (126-channel sweep) and promiscuous sniffer
+  - CC1101 Sub-GHz spectrum sweep and signal finder across three bands
+  - Settings scene for UART pin selection and CC1101 device (internal/external)
+
+  ## 1.0
+
+  - Initial release with ESP32 Marauder console over GPIO UART
+screenshots:
+  - screenshots/ss_1_home.png
+  - screenshots/ss_2_nrf24.png
+  - screenshots/ss_3_console.png
+  - screenshots/ss_4_finder.png
+  - screenshots/ss_5_subghz.png
+  - screenshots/ss_6_confirm.png
