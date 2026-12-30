@@ -1,0 +1,18 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Nartiq/Flappy-Tag-FlipperZero-.git
+    commit_sha: f097fcf8b05d26e6753916df3ce08953d8b4cd70
+name: Flappy Tag
+id: flappy_tag
+category: Games
+version: "1.0"
+author: Nartiq
+icon: flappy_tag.png
+short_description: Flap through the pipes and unlock bird tags.
+description: "Tap to keep your bird airborne, steer through the pipes, and chase a new high score. Unlock and equip collectible tags as you progress."
+changelog: "Initial catalog release."
+screenshots:
+  - menu.png
+  - nametags.png
+  - game-over.png
