@@ -1,0 +1,13 @@
+# Replace the source URL and SHA with the public repository and its submitted commit.
+sourcecode:
+  type: git
+  location:
+    origin: "https://github.com/adoeller/flipper-cept_guide.git"
+    commit_sha: "1763e689091b0408ea3f028ae457b689f4d7ba6f"
+description: "@docs/catalog-description.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/01-band.png
+  - screenshots/02-prefixes.png
+  - screenshots/03-settings.png
+  - screenshots/04-home.png

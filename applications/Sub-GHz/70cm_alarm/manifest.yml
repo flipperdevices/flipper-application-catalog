@@ -1,0 +1,12 @@
+sourcecode:
+  type: git
+  location:
+    # Replace these values with the public source repository and its submitted commit.
+    origin: "https://github.com/adoeller/flipper-70cm-alarm.git"
+    commit_sha: "b47a429f8b5170d1940c7a0d708971bc5692e9b5"
+description: "@README.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/01-scan.png
+  - screenshots/02-frequencies.png
+  - screenshots/03-menu.png
