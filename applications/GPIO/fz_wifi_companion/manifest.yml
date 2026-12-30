@@ -1,0 +1,12 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/securecodelabs/fz-wifi-companion.git
+    commit_sha: 9c7a5e5647cdbb13414be66ad7ec62783db8d050
+description: "@docs/catalog/README.md"
+changelog: "@docs/catalog/changelog.md"
+screenshots:
+  - docs/catalog/screenshots/01-home.png
+  - docs/catalog/screenshots/02-scan-setup.png
+  - docs/catalog/screenshots/03-status.png
+  - docs/catalog/screenshots/04-about.png
