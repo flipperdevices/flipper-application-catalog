@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: "https://github.com/LenixNetwork/lenix-flipper-nfc-writer.git"
-    commit_sha: "32c03ceedae4b253398b29825dc29c49e6da6944"
+    commit_sha: "7081fdaef8f5b48a48581a80c18833a0f41d78a1"
 short_description: "Read, compare, back up and write NXP ICODE SLIX-L data"
 description: "@docs/catalog.md"
 changelog: "@docs/changelog.md"
