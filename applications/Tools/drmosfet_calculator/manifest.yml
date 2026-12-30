@@ -2,11 +2,12 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/kamylwnb/drmosfet_calculator.git
-    commit_sha: 94c05ab069042bc4eac02930874ca88c928c836f
+    commit_sha: 6a735701debd78405b453f455d56d983cc553033
 description: "@docs/description.md"
 changelog: "@docs/changelog.md"
 screenshots:
-  - screenshots/calculator-25.png
-  - screenshots/menu-25.png
-  - screenshots/electronics-25.png
-  - screenshots/doppler-25.png
+  - screenshots/calculator-29.png
+  - screenshots/study-action-29.png
+  - screenshots/study-scroll-29.png
+  - screenshots/study-legend-scroll-29.png
+  - screenshots/study-example-scroll-29.png
