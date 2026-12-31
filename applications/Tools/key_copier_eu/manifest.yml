@@ -2,11 +2,12 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/noweheere/KeyCopier-EU.git
-    commit_sha: 7bbf948eaa8703e5ec501a5194422b49211dad33
+    commit_sha: 83efaaf3b6aa1a872d2794ad86ea5d7e708940c6
 description: "@README.md"
 changelog: "@CHANGELOG.md"
 screenshots:
   - "screenshots/main_menu.png"
-  - "screenshots/config.png"
-  - "screenshots/kw1.png"
-  - "screenshots/load.png"
+  - "screenshots/eu_manufacturers.png"
+  - "screenshots/abus_formats.png"
+  - "screenshots/abus_c83.png"
+  - "screenshots/bks_88.png"
