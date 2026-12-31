@@ -1,0 +1,13 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/MrOlim7/claude-quotas-flipper.git
+    commit_sha: fde1e7b3f12778ed19aa35623347c9e0548a0db9
+    subdir: flipper
+description: "@catalog/description.md"
+changelog: "@catalog/changelog.md"
+screenshots:
+  - catalog/quotas.png
+  - catalog/models.png
+  - catalog/used.png
+  - catalog/reset.png
