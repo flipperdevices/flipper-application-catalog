@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/piersroberts/flippercd.git
-    commit_sha: 9efbba8c04c2b7bb6e212e78cc6e0d97282cf560
+    commit_sha: 271eb94ed954823f854ad67c1b34442edd7ef976
 description: "@docs/description.md"
 changelog: "@docs/changelog.md"
 screenshots:
