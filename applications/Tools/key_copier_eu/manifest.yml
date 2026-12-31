@@ -1,0 +1,13 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/noweheere/KeyCopier-EU.git
+    commit_sha: 0549138038c0bc6be59f693953419fd772a15e30
+description: "@README.md"
+changelog: "@CHANGELOG.md"
+screenshots:
+  - "screenshots/main_menu.png"
+  - "screenshots/families.png"
+  - "screenshots/buntbart.png"
+  - "screenshots/bit_setup.png"
+  - "screenshots/double_bit.png"
