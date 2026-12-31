@@ -1,0 +1,23 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/kuzmin-no/FlipperZero-xComfort.git
+    commit_sha: 2c474cd9e60c04f63bdb97bd09b881110036e8e5
+short_description: xComfort tools
+description: "@description.md"
+changelog: "@CHANGELOG.md"
+screenshots:
+  - screenshots/Screenshot-20261230-220331.png
+  - screenshots/Screenshot-20261230-220357.png
+  - screenshots/Screenshot-20261230-220401.png
+  - screenshots/Screenshot-20261230-220407.png
+  - screenshots/Screenshot-20261230-220413.png
+  - screenshots/Screenshot-20261230-220422.png
+  - screenshots/Screenshot-20261230-220428.png
+  - screenshots/Screenshot-20261230-220440.png
+  - screenshots/Screenshot-20261230-220451.png
+  - screenshots/Screenshot-20261230-220502.png
+  - screenshots/Screenshot-20261230-220507.png
+  - screenshots/Screenshot-20261230-220513.png
+  - screenshots/Screenshot-20261230-220522.png
+  - screenshots/Screenshot-20261230-220533.png
