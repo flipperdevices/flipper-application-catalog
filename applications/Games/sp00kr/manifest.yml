@@ -1,0 +1,16 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/epvarious/sp00kr.git
+    commit_sha: 7c7ca54cf808bb65b1fe3eb7cfaf17f087085c25
+description: "@CATALOG_DESC.md"
+changelog: "@changelog.md"
+screenshots:
+  - screenshots/ss00.png
+  - screenshots/ss01.png
+  - screenshots/ss02.png
+  - screenshots/ss03.png
+  - screenshots/ss04.png
+  - screenshots/ss05.png
+  - screenshots/ss06.png
+  - screenshots/ss07.png
