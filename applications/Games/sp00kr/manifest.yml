@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/epvarious/sp00kr.git
-    commit_sha: 8d4867f5ff98c49262160fdef4e45c014b45db11
+    commit_sha: c98ad2ab35df885b16ca62f1df4a915765fe7686
 description: "@CATALOG_DESC.md"
 changelog: "@changelog.md"
 screenshots:
