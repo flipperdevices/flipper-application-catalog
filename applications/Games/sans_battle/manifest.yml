@@ -7,4 +7,3 @@ description: "@docs/description.md"
 changelog: "@changelog.md"
 screenshots:
   - screenshots/01_menu.png
-  - screenshots/02_bluemove.png
