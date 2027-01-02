@@ -1,0 +1,31 @@
+# Flipper Application Catalog manifest for Stay Lit.
+#
+# Validated locally against tools/bundle.py from this repo (schema, markdown
+# filter on description/changelog, icon, screenshots, build) before opening
+# this PR.
+#
+# name, id, category and version are read from application.fam
+# (name="Stay Lit", appid="stay_lit", fap_category="Tools",
+# fap_version="1.0").
+#
+# description is pulled from docs/store_readme.md in the source repo, a copy
+# of the app README trimmed to the Markdown subset the catalog renders
+# (headers 1-2, bold/italic, lists, links - no images, no HTML, no tables,
+# no blockquotes, no code blocks).
+
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/pandather/StayLit.git
+    commit_sha: 213a5c2cb2ce02278100cb9366704fb7948fabb4
+
+short_description: Turn the screen of your Flipper Zero into a flashlight!
+
+description: "@docs/store_readme.md"
+
+changelog: "@docs/changelog.md"
+
+screenshots:
+  - docs/screenshots/splash.png
+  - docs/screenshots/100percent.png
+  - docs/screenshots/flashlight.png
