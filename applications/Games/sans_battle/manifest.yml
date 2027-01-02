@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Tihon-source/flipper-sans-battle.git
-    commit_sha: 4a8f4a2949d0cf73a52aae633a43f3302afc8188
+    commit_sha: dd515c9f195992d258552da9dd101c3324acab93
 description: "@docs/description.md"
 changelog: "@changelog.md"
 screenshots:
